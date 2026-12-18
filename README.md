@@ -20,8 +20,8 @@ The project is centered around a single Jupyter notebook that walks through the 
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/AsutoshaNanda/llm-media-generation.git
-   cd llm-media-generation
+   git clone https://github.com/AsutoshaNanda/LLM-Media-Generation.git
+   cd LLM-Media-Generation
    ```
 
 2. **Install dependencies**
